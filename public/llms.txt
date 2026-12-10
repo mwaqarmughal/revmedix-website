@@ -1,0 +1,9 @@
+## Pages
+- [| Behavioral Health Billing | RevMedix](/services/:slug): No description available
+- [About RevMedix | Behavioral Health Billing Experts](/about): Meet RevMedix Solutions LLC—specialty behavioral health medical billing partners with HIPAA-aligned ops. Learn our expertise and apply.
+- [Behavioral Health Billing Resources | RevMedix Solutions](/resources): Provider guides for Spravato, TMS, therapy, and SUD billing. Practical revenue cycle insight from specialty behavioral health billers.
+- [Behavioral Health Billing Services | RevMedix Solutions LLC](/services): End-to-end behavioral health RCM: eligibility, authorizations, claims, denials, credentialing & analytics. Explore services and apply today.
+- [Billing Guide | RevMedix Solutions](/resources/:slug): No description available
+- [Contact & Free Revenue Audit | RevMedix Solutions LLC](/contact): Apply for behavioral health billing services or request a free revenue cycle assessment. Call (786) 869-6569 or send your inquiry today.
+- [How Behavioral Health RCM Works | RevMedix Process](/process): See how RevMedix onboards practices: free revenue audit, implementation, daily RCM ownership, and clear reporting. Start your assessment.
+- [RevMedix Solutions | Behavioral Health Medical Billing & RCM](/): Specialty medical billing and revenue cycle management for behavioral health. Eligibility, claims, denials & A/R—request your free audit today.
