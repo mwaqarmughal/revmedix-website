@@ -8,7 +8,7 @@ const COMPANY_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'About / Expertise', to: '/about' },
   { label: 'Our Services', to: '/services' },
-  { label: 'Resources', to: '/resources' },
+  { label: 'Blog', to: '/blog' },
   { label: 'How It Works', to: '/process' },
   { label: 'Contact / Apply', to: '/contact' },
 ];
