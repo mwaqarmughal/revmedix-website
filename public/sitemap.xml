@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://revmedixsolutions.com/</loc></url>
   <url><loc>https://revmedixsolutions.com/services</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog</loc></url>
   <url><loc>https://revmedixsolutions.com/about</loc></url>
   <url><loc>https://revmedixsolutions.com/process</loc></url>
   <url><loc>https://revmedixsolutions.com/careers</loc></url>
@@ -16,13 +16,14 @@
   <url><loc>https://revmedixsolutions.com/services/patient-billing</loc></url>
   <url><loc>https://revmedixsolutions.com/services/reporting-analytics</loc></url>
   <url><loc>https://revmedixsolutions.com/services/payment-posting</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/spravato</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/tms</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/therapy</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/substance-abuse</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/preventing-claim-denials</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/eligibility-verification-first-step</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/catching-underpayments</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/in-network-vs-out-of-network</loc></url>
-  <url><loc>https://revmedixsolutions.com/resources/clean-claims-before-submission</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/why-behavioral-health-claims-get-denied</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/spravato</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/tms</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/therapy</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/substance-abuse</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/preventing-claim-denials</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/eligibility-verification-first-step</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/catching-underpayments</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/in-network-vs-out-of-network</loc></url>
+  <url><loc>https://revmedixsolutions.com/blog/clean-claims-before-submission</loc></url>
 </urlset>
