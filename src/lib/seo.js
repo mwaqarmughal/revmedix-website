@@ -23,10 +23,10 @@ export const PAGE_SEO = {
     path: '/services',
   },
   resources: {
-    title: 'Behavioral Health Billing Resources | RevMedix Solutions',
+    title: 'Behavioral Health Billing Blog | RevMedix Solutions',
     description:
-      'Provider guides for Spravato, TMS, therapy, and SUD billing. Practical revenue cycle insight from specialty behavioral health billers.',
-    path: '/resources',
+      'Practical behavioral health billing guidance on denials, eligibility, authorizations, TMS and SPRAVATO from specialty billers.',
+    path: '/blog',
   },
   about: {
     title: 'About RevMedix | Behavioral Health Billing Experts',

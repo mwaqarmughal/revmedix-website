@@ -424,6 +424,51 @@ export const FAQS = [
 
 export const RESOURCES = [
   {
+    "slug": "why-behavioral-health-claims-get-denied",
+    "title": "Why behavioral health claims get denied: 7 common causes and how to fix them",
+    "category": "Billing insights",
+    "date": "December 11, 2026",
+    "summary": "Most denials are preventable. Here are the seven causes we see most in behavioral health billing and a practical fix for each.",
+    "intro": "A denied claim is not just a delay. It means rework, lost time and, if nobody follows up, revenue you earned but never collected. The good news is that most denials come from a small set of repeat causes, and each one can be prevented with a simple process.",
+    "sections": [
+        {
+            "heading": "1. Coverage was not verified",
+            "text": "A policy that is inactive, switched plans, or has separate behavioral health benefits will deny a perfectly coded claim. Fix: verify active coverage, plan type and behavioral health benefits before the first visit and again at the start of each treatment series."
+        },
+        {
+            "heading": "2. Prior authorization was missing or expired",
+            "text": "Services such as TMS and SPRAVATO commonly require authorization, and requirements differ by payer and plan. Fix: track every authorization with its dates and approved visit count, and renew before it runs out."
+        },
+        {
+            "heading": "3. Patient or insurance details do not match",
+            "text": "A misspelled name, a wrong date of birth or an old member ID is enough for a rejection. Fix: check ID cards and demographics at every visit and correct records right away."
+        },
+        {
+            "heading": "4. Coding errors and missing modifiers",
+            "text": "Time-based psychotherapy codes, add-on codes and modifiers have to match what was documented and what the payer expects. Fix: review coding against documentation before submission, and keep your team current on payer rules."
+        },
+        {
+            "heading": "5. Medical necessity is not supported",
+            "text": "Claims can be denied when the diagnosis or notes do not support the service billed. Fix: make sure documentation clearly supports the diagnosis, the treatment and the frequency."
+        },
+        {
+            "heading": "6. Timely filing was missed",
+            "text": "Every payer sets a deadline for submitting claims and for filing appeals. Fix: submit claims promptly, monitor unpaid claims weekly, and keep a calendar of payer deadlines."
+        },
+        {
+            "heading": "7. Denials are never worked",
+            "text": "Many denials are fixable, but only if someone follows up. Fix: log every denial with its reason, correct and resubmit or appeal quickly, and look for patterns by payer so the same denial does not repeat."
+        }
+    ],
+    "closing": "If you would like an outside review of where your claims are getting stuck, RevMedix offers a free billing audit. We will look at your denials and underpayments and show you what is fixable.",
+    "highlights": [
+        "Verify coverage and authorizations before treatment starts",
+        "Check demographics and coding before every submission",
+        "Work every denial and track patterns by payer"
+    ],
+    "body": "Most denials are preventable. Here are the seven causes we see most in behavioral health billing and a practical fix for each."
+},
+  {
     slug: 'spravato',
     title: 'Spravato (esketamine) billing',
     category: 'Specialty service lines',
@@ -573,7 +618,7 @@ export const NAV = [
     to: '/services',
     children: SERVICES.map((s) => ({ label: s.shortTitle, to: `/services/${s.slug}` })),
   },
-  { label: 'Resources', to: '/resources' },
+  { label: 'Blog', to: '/blog' },
   { label: 'About', to: '/about' },
   { label: 'Process', to: '/process' },
   { label: 'Careers', to: '/careers' },

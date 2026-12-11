@@ -71,7 +71,7 @@ async function sendToEmail(fields, subject) {
     let data = {};
     try { data = await res.json(); } catch { /* non-JSON response */ }
     if (!res.ok || !data.success) {
-      throw new Error(data.message || 'We could not send your message. Please try again in a moment.');
+      throw new Error((data.message || 'We could not send your message.') + ' If this keeps happening, email info@revmedixsolutions.com.');
     }
   } catch (err) {
     if (err.name === 'AbortError') throw new Error('The request timed out. Please check your connection and try again.');
