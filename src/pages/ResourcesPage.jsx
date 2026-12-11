@@ -16,10 +16,10 @@ export default function ResourcesPage() {
   return (
     <SiteLayout>
       <Helmet>
-        <title>Behavioral Health Billing Resources | RevMedix Solutions</title>
+        <title>Behavioral Health Billing Blog | RevMedix Solutions</title>
         <meta
           name="description"
-          content="Provider guides for Spravato, TMS, therapy, and SUD billing. Practical revenue cycle insight from specialty behavioral health billers."
+          content="Practical behavioral health billing guidance on denials, eligibility, authorizations, TMS and SPRAVATO from specialty billers."
         />
       </Helmet>
       <Seo title={seo.title} description={seo.description} url={seo.path} siteName={SITE.name} />
@@ -28,14 +28,14 @@ export default function ResourcesPage() {
           webPageSchema({ title: seo.title, description: seo.description, path: seo.path, type: 'CollectionPage' }),
           breadcrumbSchema([
             { name: 'Home', path: '/' },
-            { name: 'Resources', path: '/resources' },
+            { name: 'Blog', path: '/blog' },
           ]),
         ]}
       />
       <PageHero
-        eyebrow="Resources"
-        title="Billing insight for specialty behavioral health services"
-        description="Clear, provider-focused guidance on high-complexity service lines. Content lives in one data file so your team can expand topics without rebuilding the site."
+        eyebrow="Blog"
+        title="Behavioral health billing insights"
+        description="Practical guidance on denials, eligibility, authorizations and revenue recovery, written by specialty behavioral health billers."
       />
       <section className="py-16 lg:py-24">
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2">
@@ -55,7 +55,7 @@ export default function ResourcesPage() {
                   ))}
                 </ul>
                 <Link
-                  to={`/resources/${resource.slug}`}
+                  to={`/blog/${resource.slug}`}
                   className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
                 >
                   Open resource

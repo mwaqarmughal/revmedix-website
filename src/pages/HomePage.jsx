@@ -305,7 +305,7 @@ export default function HomePage() {
           <Reveal>
             <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-end">
               <div className="max-w-2xl">
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Resources</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">Blog</p>
                 <h2 className="mt-4 font-display text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
                   Specialty billing insight for modern behavioral health
                 </h2>
@@ -315,19 +315,19 @@ export default function HomePage() {
                 </p>
               </div>
               <Link
-                to="/resources"
+                to="/blog"
                 className="inline-flex h-11 items-center gap-2 rounded-full border border-border px-5 text-sm font-semibold text-foreground transition-colors hover:bg-secondary"
               >
-                Browse all resources
+                Browse all posts
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
           </Reveal>
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {RESOURCES.map((resource, index) => (
+            {RESOURCES.slice(0, 4).map((resource, index) => (
               <Reveal key={resource.slug} delay={index * 0.06}>
                 <Link
-                  to={`/resources/${resource.slug}`}
+                  to={`/blog/${resource.slug}`}
                   className="group flex h-full flex-col rounded-2xl border border-border bg-background p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-highlight/40 hover:shadow-md"
                 >
                   <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-highlight">
