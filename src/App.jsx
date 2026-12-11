@@ -1,5 +1,5 @@
 import React, { Suspense, lazy } from 'react';
-import { Route, Routes, BrowserRouter as Router } from 'react-router-dom';
+import { Navigate, useParams, Route, Routes, BrowserRouter as Router } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop';
 import Analytics from './components/Analytics';
 
@@ -22,6 +22,11 @@ function RouteFallback() {
   );
 }
 
+function OldPostRedirect() {
+  const { slug } = useParams();
+  return <Navigate to={`/blog/${slug}`} replace />;
+}
+
 function App() {
   return (
     <Router>
@@ -32,8 +37,11 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/services/:slug" element={<ServiceDetailPage />} />
-          <Route path="/resources" element={<ResourcesPage />} />
-          <Route path="/resources/:slug" element={<ResourceDetailPage />} />
+          <Route path="/blog" element={<ResourcesPage />} />
+          <Route path="/blog/:slug" element={<ResourceDetailPage />} />
+          <Route path="/resources" element={<Navigate to="/blog" replace />} />
+          <Route path="/resources/:slug" element={<OldPostRedirect />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="/process" element={<ProcessPage />} />
           <Route path="/careers" element={<CareersPage />} />
