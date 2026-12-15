@@ -41,10 +41,27 @@ export default function ResourcesPage() {
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2">
           {RESOURCES.map((resource, index) => (
             <Reveal key={resource.slug} delay={index * 0.06}>
-              <article className="flex h-full flex-col rounded-2xl border border-border bg-card p-7 shadow-sm">
+              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-7 shadow-sm">
+                {resource.cover ? (
+                  <img
+                    src={resource.cover.src}
+                    alt={resource.cover.alt}
+                    width={resource.cover.width}
+                    height={resource.cover.height}
+                    loading="lazy"
+                    className="-mx-7 -mt-7 mb-6 max-w-none"
+                    style={{ width: 'calc(100% + 3.5rem)' }}
+                  />
+                ) : null}
                 <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-highlight">
                   {resource.category}
                 </p>
+                {resource.date ? (
+                  <p className="mt-2 text-xs text-muted-foreground">
+                    {resource.date}
+                    {resource.readTime ? ` · ${resource.readTime}` : ''}
+                  </p>
+                ) : null}
                 <h2 className="mt-3 font-display text-2xl font-semibold tracking-tight">{resource.title}</h2>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{resource.summary}</p>
                 <ul className="mt-5 space-y-2">
@@ -58,7 +75,7 @@ export default function ResourcesPage() {
                   to={`/blog/${resource.slug}`}
                   className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
                 >
-                  Open resource
+                  Read the article
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </article>
