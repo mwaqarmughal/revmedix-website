@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t d"><title id="t">SPRAVATO claim workflow from eligibility to payment</title><desc id="d">Eight steps that protect every SPRAVATO claim from benefit verification to working the payment</desc><rect width="1200" height="600" fill="#f3f8fc"/>
+<text x="600" y="64" text-anchor="middle" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#1d3347">From first call to payment in eight steps</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="45" y="125" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="91" cy="175" r="28" fill="#1f78b4"/><text x="91" y="185" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">1</text>
+<text x="69" y="241" font-size="22" font-weight="700" fill="#1d3347">Verify benefits</text>
+<text x="69" y="275" font-size="18" fill="#53687a">Medical or pharmacy</text>
+<path d="M310 215 H335" stroke="#9db8cc" stroke-width="4"/>
+<rect x="335" y="125" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="381" cy="175" r="28" fill="#1f78b4"/><text x="381" y="185" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">2</text>
+<text x="359" y="241" font-size="22" font-weight="700" fill="#1d3347">Prior authorization</text>
+<text x="359" y="275" font-size="18" fill="#53687a">Dose and dates match</text>
+<path d="M600 215 H625" stroke="#9db8cc" stroke-width="4"/>
+<rect x="625" y="125" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="671" cy="175" r="28" fill="#1f78b4"/><text x="671" y="185" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">3</text>
+<text x="649" y="241" font-size="22" font-weight="700" fill="#1d3347">REMS enrollment</text>
+<text x="649" y="275" font-size="18" fill="#53687a">Clinic and patient</text>
+<path d="M890 215 H915" stroke="#9db8cc" stroke-width="4"/>
+<rect x="915" y="125" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="961" cy="175" r="28" fill="#1f78b4"/><text x="961" y="185" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">4</text>
+<text x="939" y="241" font-size="22" font-weight="700" fill="#1d3347">Treatment session</text>
+<text x="939" y="275" font-size="18" fill="#53687a">Direct observation</text>
+<rect x="45" y="340" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="91" cy="390" r="28" fill="#2e9e6b"/><text x="91" y="400" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">5</text>
+<text x="69" y="456" font-size="22" font-weight="700" fill="#1d3347">Monitoring</text>
+<text x="69" y="490" font-size="18" fill="#53687a">At least two hours</text>
+<path d="M310 430 H335" stroke="#9db8cc" stroke-width="4"/>
+<rect x="335" y="340" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="381" cy="390" r="28" fill="#2e9e6b"/><text x="381" y="400" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">6</text>
+<text x="359" y="456" font-size="22" font-weight="700" fill="#1d3347">Monitoring form</text>
+<text x="359" y="490" font-size="18" fill="#53687a">Completed and filed</text>
+<path d="M600 430 H625" stroke="#9db8cc" stroke-width="4"/>
+<rect x="625" y="340" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="671" cy="390" r="28" fill="#2e9e6b"/><text x="671" y="400" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">7</text>
+<text x="649" y="456" font-size="22" font-weight="700" fill="#1d3347">Claim review</text>
+<text x="649" y="490" font-size="18" fill="#53687a">Codes units approval</text>
+<path d="M890 430 H915" stroke="#9db8cc" stroke-width="4"/>
+<rect x="915" y="340" width="265" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="961" cy="390" r="28" fill="#2e9e6b"/><text x="961" y="400" text-anchor="middle" font-size="28" font-weight="700" fill="#fff">8</text>
+<text x="939" y="456" font-size="22" font-weight="700" fill="#1d3347">Work the payment</text>
+<text x="939" y="490" font-size="18" fill="#53687a">Denials and shortfalls</text>
+</g></svg>
