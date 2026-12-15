@@ -424,6 +424,347 @@ export const FAQS = [
 
 export const RESOURCES = [
   {
+  "slug": "spravato-billing-2026-denials-guide",
+  "title": "SPRAVATO billing in 2026 and why your claims keep getting denied",
+  "metaTitle": "SPRAVATO Billing in 2026 Codes Denials and REMS Guide | RevMedix",
+  "category": "SPRAVATO billing",
+  "date": "December 14, 2026",
+  "isoDate": "2026-12-14",
+  "readTime": "11 min read",
+  "author": "RevMedix Solutions billing team",
+  "cover": {
+    "src": "/blog/spravato-billing-2026-cover.svg",
+    "alt": "SPRAVATO billing in 2026 with the codes J0013 G2082 and G2083",
+    "width": 1200,
+    "height": 630
+  },
+  "summary": "Claims denied after a two hour session. Learn what changed in 2026, which code each payer expects, and the REMS records that protect every SPRAVATO claim.",
+  "highlights": [
+    "Use J0013 per milligram for payers that need it and G2082 or G2083 for Medicare",
+    "Match every claim to the authorization before it is sent",
+    "Keep REMS enrollment and monitoring records in every chart"
+  ],
+  "blocks": [
+    {
+      "type": "p",
+      "text": "You did the hard part. Your clinic is REMS certified, your team is trained, and patients sit in your treatment room for a full two hours at every session. Then the payments come back short, or a claim is denied weeks after the treatment already happened. For a service that ties up a room and a staff member for two hours, every denied claim hurts twice. You lose the revenue and you lose the time that could have gone to another patient."
+    },
+    {
+      "type": "p",
+      "text": "This guide is written for psychiatrists, nurse practitioners and practice managers who run SPRAVATO programs. It explains why claims get denied, what changed in 2026, which code to use for each type of payer, and the documentation and habits that keep claims paid the first time."
+    },
+    {
+      "type": "callout",
+      "tone": "pain",
+      "title": "Does this sound like your week",
+      "items": [
+        "A two hour session was delivered and the claim came back denied.",
+        "The prior authorization was approved but the claim was still rejected.",
+        "Nobody is fully sure which code to use now that S0013 is gone.",
+        "Your team spends hours on REMS paperwork and still worries something is missing.",
+        "Cash is tied up in the drug you already bought while appeals drag on."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Why SPRAVATO billing hurts more than other services"
+    },
+    {
+      "type": "p",
+      "text": "Most behavioral health services are billed once the visit is finished. SPRAVATO asks your billing process to get five things right at the same time."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The right benefit. Some plans pay through the medical benefit and others through the pharmacy benefit. Billing the wrong one, or both, leads to rejections and payments taken back.",
+        "Cash tied up in the drug. When you buy and bill, you pay for the medication first and wait for the payer to reimburse you. A denial leaves that money stuck.",
+        "Documentation tied to payment. The REMS monitoring record is a safety requirement, and payers also look for it when they review a claim.",
+        "Dose based coding. Codes and units must match the milligrams actually given, and they must match the authorization.",
+        "Payers that move at different speeds. The same session can be billed differently depending on the plan, and some payers update their systems later than others."
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What changed in 2026"
+    },
+    {
+      "type": "p",
+      "text": "On January 1, 2026, CMS discontinued the temporary HCPCS code S0013 and replaced it with J0013, which describes esketamine nasal spray per 1 mg. Claims sent with S0013 for 2026 dates of service are likely to be rejected."
+    },
+    {
+      "type": "p",
+      "text": "Medicare did not change. Medicare and Medicare Advantage plans continue to use the bundled codes G2082 for sessions up to 56 mg and G2083 for sessions above 56 mg. Blue Cross Blue Shield of Michigan, in guidance revised in March 2026, tells providers to bill Medicare Advantage members with G2082 and G2083 and to bill commercial members with J0013, one unit for each milligram given. The same guidance says the G codes are not payable for commercial members."
+    },
+    {
+      "type": "p",
+      "text": "That is one payer, and rules differ from plan to plan. This is why the first step is always to read the current written policy of every payer you bill."
+    },
+    {
+      "type": "image",
+      "src": "/blog/spravato-code-map.svg",
+      "alt": "Diagram showing which SPRAVATO billing code applies to Medicare, commercial and Medicaid plans, and TRICARE",
+      "caption": "Which code applies depends on who pays. Always confirm with the payer.",
+      "width": 1200,
+      "height": 720
+    },
+    {
+      "type": "h3",
+      "text": "How the codes work"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Payer type",
+        "Code",
+        "Units",
+        "What it covers"
+      ],
+      "rows": [
+        [
+          "Medicare and Medicare Advantage",
+          "G2082 for up to 56 mg and G2083 for above 56 mg",
+          "1 unit",
+          "The drug, the administration and the two hour observation"
+        ],
+        [
+          "Commercial plans and many Medicaid plans",
+          "J0013",
+          "1 unit for each mg, so 56 or 84 units",
+          "The drug only. Administration and observation follow each payer policy"
+        ],
+        [
+          "TRICARE",
+          "G2082 and G2083",
+          "1 unit",
+          "Buy and bill only. S0013 is not reimbursable"
+        ]
+      ]
+    },
+    {
+      "type": "p",
+      "text": "Two details cause quiet denials. First, G2082 and G2083 are for established patients, so the first visit may need a different billing approach. Second, do not report prolonged service codes such as 99417 or G2212 together with G2082 or G2083, because the observation time is already included."
+    },
+    {
+      "type": "callout",
+      "tone": "warn",
+      "title": "Check your authorizations now",
+      "text": "If a prior authorization was approved before 2026 under the old code S0013, ask the payer whether it carries over to J0013. An authorization that names a different code or a different dose than the one on the claim is one of the easiest ways to lose a payment."
+    },
+    {
+      "type": "h2",
+      "text": "REMS documentation that protects every claim"
+    },
+    {
+      "type": "p",
+      "text": "SPRAVATO is available only through a restricted FDA safety program called the SPRAVATO REMS. The program has been updated several times, including changes in 2026, so always download the current forms from the official REMS website instead of reusing old copies. In practice, six items sit behind almost every clean claim."
+    },
+    {
+      "type": "checklist",
+      "title": "Keep these in the chart for every session",
+      "items": [
+        "The clinic is REMS certified and the certification is current",
+        "The patient is enrolled before the first dose with the Patient Enrollment Form",
+        "The dose is taken in the clinic under direct observation",
+        "Monitoring lasts at least two hours, with blood pressure and pulse oximetry recorded, and the start time and end time are written down",
+        "The provider documents that the patient is clinically stable before discharge",
+        "The Patient Monitoring Form is completed, with the outcome fields filled in, and submitted"
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The manufacturer follows up with a clinic when monitoring forms do not arrive within 60 days of a patient enrolling, and payers may treat a missing form or missing time stamps as incomplete documentation. A claim can be perfectly coded and still lose payment because the chart does not prove the two hours happened."
+    },
+    {
+      "type": "image",
+      "src": "/blog/spravato-claim-workflow.svg",
+      "alt": "Eight step SPRAVATO workflow from verifying benefits to working the payment",
+      "caption": "Eight checkpoints that protect a SPRAVATO claim from the first call to payment.",
+      "width": 1200,
+      "height": 600
+    },
+    {
+      "type": "h2",
+      "text": "Seven reasons SPRAVATO claims get denied and how to fix each one"
+    },
+    {
+      "type": "h3",
+      "text": "1. No prior authorization or an expired one"
+    },
+    {
+      "type": "p",
+      "text": "This is the most common and the most preventable cause. Authorizations carry start dates, end dates and an approved number of visits. Sessions delivered after the end date, or beyond the visit count, are denied even though the patient qualified. The fix is an authorization tracker with expiry dates, and renewal requests that start well before the last approved session."
+    },
+    {
+      "type": "h3",
+      "text": "2. The authorization does not match the claim"
+    },
+    {
+      "type": "p",
+      "text": "The authorization names one dose or one code and the claim shows another. Examples include an approval written under S0013 with a claim sent under J0013, or billed units that go beyond the approved dose. The fix is to compare the authorization to the claim before it leaves your office."
+    },
+    {
+      "type": "h3",
+      "text": "3. The wrong code for the payer"
+    },
+    {
+      "type": "p",
+      "text": "Medicare and Medicare Advantage expect G2082 or G2083. Many commercial and Medicaid plans expect J0013 with observation handled under their own rules. Sending the Medicare code to a commercial plan, or the reverse, is a common reason for rejection. The fix is a payer code matrix that your billers update every time a payer changes its policy."
+    },
+    {
+      "type": "h3",
+      "text": "4. Unit errors on J0013"
+    },
+    {
+      "type": "p",
+      "text": "J0013 is billed per milligram, so a 56 mg dose is 56 units and an 84 mg dose is 84 units. Billing one unit per device, or entering the wrong number, causes underpayment or denial. The fix is to reconcile the units on every claim to the dose written in the session note."
+    },
+    {
+      "type": "h3",
+      "text": "5. Weak documentation of treatment resistant depression"
+    },
+    {
+      "type": "p",
+      "text": "Many payers expect proof that the patient did not respond to at least two oral antidepressants, along with the diagnosis, the dates and the doses tried. If that history is scattered across old notes, the request or the claim is denied for medical necessity. The fix is a one page treatment history in the chart that lists each medication, dose, dates and outcome."
+    },
+    {
+      "type": "h3",
+      "text": "6. Missing REMS records"
+    },
+    {
+      "type": "p",
+      "text": "No enrollment proof, no monitoring end time or no monitoring form invites an incomplete documentation denial. The fix is a check before billing that confirms each of these items is in the chart before the claim is released."
+    },
+    {
+      "type": "h3",
+      "text": "7. Billing the wrong benefit or both"
+    },
+    {
+      "type": "p",
+      "text": "When a specialty pharmacy supplies the drug, also billing the drug to the medical benefit can create duplicate payment problems. When the clinic buys the drug, the pharmacy route does not apply. The fix is to confirm at verification which route the plan requires and to note it on the account."
+    },
+    {
+      "type": "h2",
+      "text": "A pre session checklist for your front desk and billers"
+    },
+    {
+      "type": "checklist",
+      "title": "Complete this before the patient sits down",
+      "items": [
+        "Coverage is active and the benefit route is confirmed",
+        "Prior authorization is active, covers this date and matches the dose",
+        "REMS enrollment is on file",
+        "The payer code matrix shows the right code for this plan",
+        "The monitoring form and time record are ready",
+        "The patient is established, or a plan for first visit billing is set"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "What to do when a claim is denied"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Read the denial reason and remark code before doing anything else.",
+        "Match the reason to one of the seven causes above to find the root problem.",
+        "If the cause is a simple error such as units or codes, correct the claim and resubmit it.",
+        "If the cause is medical necessity or authorization, prepare an appeal with supporting records.",
+        "Write down the appeal deadline the day the denial arrives and put it on a calendar.",
+        "Record the cause so the same denial does not happen again."
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "What a strong appeal letter includes"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The diagnosis and its severity",
+        "The medications tried, with doses and dates, and why each one was stopped",
+        "The dose plan and why it is appropriate for the patient",
+        "Proof of REMS compliance, including enrollment and monitoring records",
+        "A clear request that names the claim and the date of service"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Numbers to watch every month"
+    },
+    {
+      "type": "p",
+      "text": "You cannot fix what you do not measure. Review these numbers every month and look for patterns by payer."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "First pass acceptance rate for SPRAVATO claims",
+        "Denial rate by payer and by reason",
+        "Authorizations that expire in the next 30 days",
+        "Days in AR for SPRAVATO claims",
+        "Payments that came in below the expected rate"
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Should you handle this in house"
+    },
+    {
+      "type": "p",
+      "text": "Some practices manage SPRAVATO billing well with a trained biller on staff. It works when volume is small and one person owns authorizations, coding and follow up. It breaks down when that person is also answering phones, when a payer changes a code, or when someone goes on leave and authorizations quietly expire."
+    },
+    {
+      "type": "p",
+      "text": "RevMedix works with behavioral health, TMS and SPRAVATO practices every day. We verify benefits, manage authorizations, check every claim against the authorization and the chart, and follow every denial through to payment. If you are not sure where your claims are leaking, a free billing audit is the fastest way to find out."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the 2026 HCPCS code for SPRAVATO",
+      "answer": "J0013, which describes esketamine nasal spray per 1 mg, replaced S0013 on January 1, 2026 for payers that bill the drug separately. Medicare and Medicare Advantage continue to use G2082 and G2083."
+    },
+    {
+      "question": "How many units of J0013 should I bill",
+      "answer": "Bill one unit for each milligram given. A 56 mg dose is 56 units and an 84 mg dose is 84 units."
+    },
+    {
+      "question": "Can I bill G2082 or G2083 to commercial plans",
+      "answer": "Often not. Some commercial payers, such as Blue Cross Blue Shield of Michigan, say these codes are not payable for commercial members. Follow the written policy of each payer."
+    },
+    {
+      "question": "How long must a patient be monitored after SPRAVATO",
+      "answer": "The REMS requires monitoring for at least two hours after administration. The provider decides when the patient is clinically stable enough to leave."
+    },
+    {
+      "question": "Does SPRAVATO need prior authorization",
+      "answer": "Many payers require it. Requests commonly ask for proof that the patient did not respond to at least two oral antidepressants, but criteria vary by payer and plan."
+    },
+    {
+      "question": "Can SPRAVATO be used without an oral antidepressant",
+      "answer": "Yes. In January 2025 the FDA approved SPRAVATO as a monotherapy for adults with treatment resistant depression. Payer policies may still ask for specific criteria, so confirm before treatment."
+    },
+    {
+      "question": "Who can help with SPRAVATO billing",
+      "answer": "RevMedix Solutions handles eligibility, prior authorization, claims, denials and follow up for SPRAVATO and TMS practices. You can request a free billing audit from the contact page."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FDA approval letter for the March 2025 SPRAVATO REMS modification",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2025/211243Orig1s021ltr.pdf"
+    },
+    {
+      "label": "Johnson and Johnson announcement of the January 2025 SPRAVATO monotherapy approval",
+      "url": "https://www.jnj.com/innovativemedicine/us/news-center/neuroscience/spravato-esketamine-approved-in-the-u-s-as-the-first-and-only-monotherapy-for-adults-with-treatment-resistant-depression"
+    },
+    {
+      "label": "Blue Cross Blue Shield of Michigan SPRAVATO purchasing and billing information revised March 2026",
+      "url": "https://authorizations.bcbsm.com/docs/spravato-purchasing-billing.pdf"
+    }
+  ],
+  "disclaimer": "This article is general information for providers and is not legal, coding or medical advice. Payer rules change often, so confirm every requirement with the payer and the official REMS program."
+},
+  {
     "slug": "why-behavioral-health-claims-get-denied",
     "title": "Why behavioral health claims get denied: 7 common causes and how to fix them",
     "category": "Billing insights",
