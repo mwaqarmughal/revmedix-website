@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="t"><title id="t">When to verify eligibility</title><rect width="1200" height="600" fill="#f3f8fc"/>
+<text x="600" y="64" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#1d3347">When to verify eligibility</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="45.0" y="120" width="355.3" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="91.0" cy="168" r="26" fill="#1f78b4"/><text x="91.0" y="178" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">1</text>
+<text x="69.0" y="232" font-size="22" font-weight="700" fill="#1d3347">Book the visit</text>
+<text x="69.0" y="266" font-size="18" fill="#53687a">Warn the patient early</text>
+<rect x="422.3" y="120" width="355.3" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="468.3" cy="168" r="26" fill="#1f78b4"/><text x="468.3" y="178" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">2</text>
+<text x="446.3" y="232" font-size="22" font-weight="700" fill="#1d3347">Two days before</text>
+<text x="446.3" y="266" font-size="18" fill="#53687a">Catch recent changes</text>
+<rect x="799.7" y="120" width="355.3" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="845.7" cy="168" r="26" fill="#1f78b4"/><text x="845.7" y="178" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">3</text>
+<text x="823.7" y="232" font-size="22" font-weight="700" fill="#1d3347">At check in</text>
+<text x="823.7" y="266" font-size="18" fill="#53687a">Card and details</text>
+<rect x="233.7" y="335" width="355.3" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="279.7" cy="383" r="26" fill="#2e9e6b"/><text x="279.7" y="393" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">4</text>
+<text x="257.7" y="447" font-size="22" font-weight="700" fill="#1d3347">Each new month</text>
+<text x="257.7" y="481" font-size="18" fill="#53687a">Coverage resets often</text>
+<rect x="611.0" y="335" width="355.3" height="180" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+<circle cx="657.0" cy="383" r="26" fill="#2e9e6b"/><text x="657.0" y="393" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">5</text>
+<text x="635.0" y="447" font-size="22" font-weight="700" fill="#1d3347">On any change</text>
+<text x="635.0" y="481" font-size="18" fill="#53687a">New plan or job</text>
+</g></svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="t d">
+  <title id="t">Which SPRAVATO code do you bill</title>
+  <desc id="d">Diagram showing Medicare and Medicare Advantage use G2082 and G2083, commercial and many Medicaid plans use J0013 per milligram, and TRICARE uses G2082 and G2083 only</desc>
+  <rect width="1200" height="720" fill="#f3f8fc"/>
+  <text x="600" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#1d3347">Which code do you bill</text>
+  <text x="600" y="102" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#53687a">The answer depends on who pays</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="50" y="150" width="340" height="120" rx="16" fill="#1f78b4"/>
+    <text x="220" y="200" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">Medicare and</text>
+    <text x="220" y="236" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">Medicare Advantage</text>
+    <rect x="50" y="300" width="340" height="120" rx="16" fill="#2e9e6b"/>
+    <text x="220" y="350" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">Commercial and</text>
+    <text x="220" y="386" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">many Medicaid plans</text>
+    <rect x="50" y="450" width="340" height="120" rx="16" fill="#14304f"/>
+    <text x="220" y="522" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">TRICARE</text>
+    <g stroke="#9db8cc" stroke-width="4" fill="none"><path d="M390 210 H450"/><path d="M390 360 H450"/><path d="M390 510 H450"/></g>
+    <rect x="450" y="150" width="700" height="120" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+    <text x="480" y="192" font-size="26" font-weight="700" fill="#1d3347">G2082 up to 56 mg and G2083 above 56 mg</text>
+    <text x="480" y="228" font-size="21" fill="#53687a">One unit each. Covers the drug, the administration</text>
+    <text x="480" y="254" font-size="21" fill="#53687a">and the two hour observation</text>
+    <rect x="450" y="300" width="700" height="120" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+    <text x="480" y="342" font-size="26" font-weight="700" fill="#1d3347">J0013 billed per 1 mg of esketamine</text>
+    <text x="480" y="378" font-size="21" fill="#53687a">56 mg means 56 units and 84 mg means 84 units. Services for</text>
+    <text x="480" y="404" font-size="21" fill="#53687a">observation follow the written policy of each payer</text>
+    <rect x="450" y="450" width="700" height="120" rx="16" fill="#fff" stroke="#c9dcea" stroke-width="3"/>
+    <text x="480" y="492" font-size="26" font-weight="700" fill="#1d3347">Buy and bill with G2082 and G2083 only</text>
+    <text x="480" y="528" font-size="21" fill="#53687a">The old code S0013 is not reimbursable for these patients</text>
+    <rect x="50" y="610" width="1100" height="72" rx="14" fill="#fff4e6" stroke="#f2c48d" stroke-width="3"/>
+    <text x="600" y="655" text-anchor="middle" font-size="24" font-weight="700" fill="#8a4b08">S0013 was discontinued on January 1 2026. Always confirm each payer policy</text>
+  </g>
+</svg>

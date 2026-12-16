@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="t"><title id="t">Psychotherapy time bands and codes</title><rect width="1200" height="420" fill="#f3f8fc"/>
+<text x="600" y="62" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#1d3347">Psychotherapy time decides the code</text>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="60" y="110" width="380" height="120" rx="14" fill="#1f78b4"/><text x="250" y="165" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">90832</text><text x="250" y="205" text-anchor="middle" font-size="22" fill="#dbeaf6">16 to 37 minutes</text>
+<rect x="450" y="110" width="320" height="120" rx="14" fill="#2e9e6b"/><text x="610" y="165" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">90834</text><text x="610" y="205" text-anchor="middle" font-size="22" fill="#e1f5eb">38 to 52 minutes</text>
+<rect x="780" y="110" width="360" height="120" rx="14" fill="#14304f"/><text x="960" y="165" text-anchor="middle" font-size="40" font-weight="700" fill="#fff">90837</text><text x="960" y="205" text-anchor="middle" font-size="22" fill="#cfe0ee">53 minutes or more</text>
+<text x="60" y="275" font-size="22" font-weight="700" fill="#53687a">With an E and M visit use the add on codes</text>
+<rect x="60" y="295" width="380" height="64" rx="12" fill="#fff" stroke="#c9dcea" stroke-width="3"/><text x="250" y="336" text-anchor="middle" font-size="28" font-weight="700" fill="#1d3347">90833</text>
+<rect x="450" y="295" width="320" height="64" rx="12" fill="#fff" stroke="#c9dcea" stroke-width="3"/><text x="610" y="336" text-anchor="middle" font-size="28" font-weight="700" fill="#1d3347">90836</text>
+<rect x="780" y="295" width="360" height="64" rx="12" fill="#fff" stroke="#c9dcea" stroke-width="3"/><text x="960" y="336" text-anchor="middle" font-size="28" font-weight="700" fill="#1d3347">90838</text>
+<text x="600" y="395" text-anchor="middle" font-size="20" fill="#53687a">Under 16 minutes is not billed as psychotherapy</text>
+</g></svg>
