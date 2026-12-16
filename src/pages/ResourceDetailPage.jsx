@@ -12,6 +12,7 @@ import { absoluteUrl, breadcrumbSchema, faqSchema, webPageSchema } from '@/lib/s
 const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function resourceMetaDescription(resource) {
+  if (resource.metaDescription) return resource.metaDescription;
   const base = `${resource.summary} Get specialty billing support from RevMedix.`;
   return base.length > 160 ? `${base.slice(0, 157).trim()}…` : base;
 }
@@ -137,7 +138,10 @@ export default function ResourceDetailPage() {
   const isRich = Array.isArray(resource.blocks);
   const toc = isRich ? resource.blocks.filter((b) => b.type === 'h2').map((b) => ({ id: slugify(b.text), text: b.text })) : [];
   if (isRich && resource.faq) toc.push({ id: 'faq', text: 'Frequently asked questions' });
-  const related = RESOURCES.filter((r) => r.slug !== resource.slug).slice(0, 2);
+  const related = (resource.related
+    ? resource.related.map((s) => RESOURCES.find((r) => r.slug === s)).filter(Boolean)
+    : RESOURCES.filter((r) => r.slug !== resource.slug)
+  ).slice(0, 2);
 
   const article = {
     ...webPageSchema({ title, description, path, type: 'Article' }),
@@ -154,9 +158,15 @@ export default function ResourceDetailPage() {
       <Helmet>
         <title>{title}</title>
         <meta name="description" content={description} />
-        {resource.cover ? <meta property="og:image" content={absoluteUrl(resource.cover.src)} /> : null}
       </Helmet>
-      <Seo title={title} description={description} url={path} siteName={SITE.name} />
+      <Seo
+        title={title}
+        description={description}
+        url={path}
+        siteName={SITE.name}
+        type="article"
+        image={resource.cover ? absoluteUrl(resource.cover.src) : undefined}
+      />
       <JsonLd
         data={[
           article,

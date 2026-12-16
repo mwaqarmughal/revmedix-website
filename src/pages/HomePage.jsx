@@ -328,8 +328,19 @@ export default function HomePage() {
               <Reveal key={resource.slug} delay={index * 0.06}>
                 <Link
                   to={`/blog/${resource.slug}`}
-                  className="group flex h-full flex-col rounded-2xl border border-border bg-background p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-highlight/40 hover:shadow-md"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-highlight/40 hover:shadow-md"
                 >
+                  {resource.cover ? (
+                    <img
+                      src={resource.cover.src}
+                      alt={resource.cover.alt}
+                      width={resource.cover.width}
+                      height={resource.cover.height}
+                      loading="lazy"
+                      className="-mx-6 -mt-6 mb-5 max-w-none"
+                      style={{ width: 'calc(100% + 3rem)' }}
+                    />
+                  ) : null}
                   <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-highlight">
                     {resource.category}
                   </p>

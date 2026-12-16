@@ -41,7 +41,10 @@ export default function ResourcesPage() {
         <div className="mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2">
           {RESOURCES.map((resource, index) => (
             <Reveal key={resource.slug} delay={index * 0.06}>
-              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-7 shadow-sm">
+              <Link
+                to={`/blog/${resource.slug}`}
+                className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card p-7 shadow-sm transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              >
                 {resource.cover ? (
                   <img
                     src={resource.cover.src}
@@ -62,7 +65,7 @@ export default function ResourcesPage() {
                     {resource.readTime ? ` · ${resource.readTime}` : ''}
                   </p>
                 ) : null}
-                <h2 className="mt-3 font-display text-2xl font-semibold tracking-tight">{resource.title}</h2>
+                <h2 className="mt-3 font-display text-2xl font-semibold tracking-tight group-hover:text-primary">{resource.title}</h2>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-muted-foreground">{resource.summary}</p>
                 <ul className="mt-5 space-y-2">
                   {resource.highlights.slice(0, 3).map((item) => (
@@ -71,14 +74,11 @@ export default function ResourcesPage() {
                     </li>
                   ))}
                 </ul>
-                <Link
-                  to={`/blog/${resource.slug}`}
-                  className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
-                >
+                <span className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
                   Read the article
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
-              </article>
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </span>
+              </Link>
             </Reveal>
           ))}
         </div>
