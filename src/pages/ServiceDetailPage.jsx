@@ -8,7 +8,20 @@ import JsonLd from '@/components/JsonLd';
 import SiteLayout from '@/components/site/SiteLayout';
 import PageHero from '@/components/site/PageHero';
 import CtaBand from '@/components/site/CtaBand';
-import { SERVICES, SITE } from '@/lib/siteData';
+import { RESOURCES, SERVICES, SITE } from '@/lib/siteData';
+
+// Blog guides shown on each service page. Edit this list to change the links.
+const SERVICE_GUIDES = {
+  'eligibility-benefits': ['eligibility-verification-first-step', 'in-network-vs-out-of-network'],
+  'utilization-review': ['tms', 'substance-abuse', 'spravato-billing-2026-denials-guide'],
+  'claims-submission': ['clean-claims-before-submission', 'mdm-and-therapy-billing', 'therapy'],
+  'denial-management': ['why-behavioral-health-claims-get-denied', 'preventing-claim-denials'],
+  'ar-follow-up': ['catching-underpayments', 'why-behavioral-health-claims-get-denied'],
+  'credentialing-contracting': ['in-network-vs-out-of-network', 'eligibility-verification-first-step'],
+  'patient-billing': ['eligibility-verification-first-step', 'therapy'],
+  'reporting-analytics': ['preventing-claim-denials', 'catching-underpayments'],
+  'payment-posting': ['catching-underpayments', 'clean-claims-before-submission'],
+};
 import { breadcrumbSchema, serviceSchema } from '@/lib/seo';
 
 function serviceMetaDescription(service) {
@@ -22,6 +35,7 @@ export default function ServiceDetailPage() {
   if (!service) return <Navigate to="/services" replace />;
 
   const related = SERVICES.filter((item) => item.slug !== service.slug).slice(0, 3);
+  const guides = (SERVICE_GUIDES[service.slug] || []).map((s) => RESOURCES.find((r) => r.slug === s)).filter(Boolean);
   const title = `${service.title} | Behavioral Health Billing | RevMedix`;
   const description = serviceMetaDescription(service);
   const path = `/services/${service.slug}`;
@@ -117,6 +131,27 @@ export default function ServiceDetailPage() {
           </div>
         </div>
       </section>
+
+      {guides.length > 0 && (
+        <section className="border-t border-border py-16">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6">
+            <h2 className="font-display text-2xl font-semibold tracking-tight">Related guides</h2>
+            <div className="mt-8 grid gap-5 md:grid-cols-3">
+              {guides.map((g) => (
+                <Link
+                  key={g.slug}
+                  to={`/blog/${g.slug}`}
+                  className="rounded-2xl border border-border bg-card p-5 transition-shadow hover:shadow-md"
+                >
+                  <h3 className="font-semibold">{g.title}</h3>
+                  <p className="mt-2 text-sm text-muted-foreground">{g.summary}</p>
+                  <span className="mt-3 inline-block text-sm font-semibold text-primary">Read the guide →</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <section className="border-t border-border bg-secondary/40 py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">

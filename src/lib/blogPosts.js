@@ -1,4 +1,5 @@
 // Blog posts. Add a new post by copying one entry in this list.
+import { markdownPosts } from './markdownPosts';
 import img_claim_journey from '@/assets/blog/claim-journey.svg';
 import img_clean_claims_cover from '@/assets/blog/clean-claims-cover.png';
 import img_denials_cover from '@/assets/blog/denials-cover.png';
@@ -21,7 +22,7 @@ import img_tms_cover from '@/assets/blog/tms-cover.png';
 import img_underpayment_loop from '@/assets/blog/underpayment-loop.svg';
 import img_underpayments_cover from '@/assets/blog/underpayments-cover.png';
 
-export const RESOURCES = [
+const CODE_POSTS = [
   {
     "slug": "spravato-billing-2026-denials-guide",
     "title": "SPRAVATO billing in 2026 and why your claims keep getting denied",
@@ -1667,7 +1668,7 @@ export const RESOURCES = [
       {
         "type": "ul",
         "items": [
-          "Choose the E and M level from medical decision making or from E and M time that leaves out the psychotherapy minutes.",
+          "Choose the E and M level from medical decision making only. CPT does not allow time to select the E and M level when a psychotherapy add on is reported.",
           "Never count the same minutes toward both the E and M service and the psychotherapy.",
           "Do not bill a standalone psychotherapy code next to an E and M visit by the same clinician.",
           "Interactive complexity is a separate add on that applies only when specific communication factors are present and documented."
@@ -3205,3 +3206,6 @@ export const RESOURCES = [
     "body": "There is no single right answer. Compare the two models, weigh your payer mix and costs and choose the path that fits your practice and patients."
   }
 ];
+
+// Posts written as Markdown files (src/content/blog) are listed first, newest first.
+export const RESOURCES = [...markdownPosts, ...CODE_POSTS];

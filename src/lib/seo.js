@@ -1,7 +1,7 @@
 import { FAQS, IMAGES, SERVICES, SITE } from '@/lib/siteData';
 
 export const SITE_ORIGIN = 'https://revmedixsolutions.com';
-export const LOGO_URL = IMAGES.logo;
+export const LOGO_URL = IMAGES.logo.startsWith('http') ? IMAGES.logo : `${SITE_ORIGIN}${IMAGES.logo}`;
 
 export const PAGE_SEO = {
   careers: {

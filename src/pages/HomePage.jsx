@@ -48,7 +48,7 @@ export default function HomePage() {
   return (
     <SiteLayout>
       <Helmet>
-        <title>RevMedix Solutions | Behavioral Health Medical Billing & RCM</title>
+        <title>{homeSeo.title}</title>
         <meta
           name="description"
           content="Specialty medical billing and revenue cycle management for behavioral health. Eligibility, claims, denials & A/R—request your free audit today."
