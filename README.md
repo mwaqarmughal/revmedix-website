@@ -23,3 +23,21 @@ Edit the `CAREERS` list in `src/lib/siteData.js`.
 
 ## Images
 The logo is now stored in `public/logo.jpg`. Other photos in `siteData.js` (`IMAGES`) still load from Hostinger's servers. Download them and save them in `public/` before you cancel Hostinger, then change their paths.
+
+
+## Add a blog post without touching any code
+1. In GitHub open the folder `src/content/blog`, choose **Add file, Create new file**, and name it like `my-new-post.md`.
+2. Paste the post. Copy the top of `mdm-and-therapy-billing.md` to start. The lines between the two `---` marks hold the title, date, summary and cover image.
+3. Optional pictures go in `src/assets/blog-images`. Use the same file name in the post, for example `cover: my-cover.png`.
+4. Click **Commit changes**. Cloudflare rebuilds in a minute or two. The blog page, the page address, the sitemap, the search tags and the readable text for search engines are all created automatically.
+
+### What you can write inside a post
+- `## Heading` and `### Smaller heading`
+- Plain paragraphs, `- bullet` lines and `1. numbered` lines
+- Tables written with `|` marks
+- `![alt text](image-file.png)` then a line like `*caption text*`
+- A pain point box, a warning box or a checklist box that starts with `:::pain Title`, `:::warn Title` or `:::checklist Title` and ends with `:::`
+- A `## Frequently asked questions` section with each question as a `###` line followed by its answer
+
+## SEO that runs by itself
+Every build creates a real page file for every address with its own title, description, share image and structured data, plus `sitemap.xml` and `llms.txt`. After the first deploy submit `https://revmedixsolutions.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools. You do this once.
